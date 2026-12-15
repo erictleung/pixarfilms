@@ -134,13 +134,13 @@ Here, let’s review the functions of SQL covered above.
 ``` r
 
 sessionInfo()
-#> R version 4.6.1 (2026-06-24)
+#> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.4 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -158,15 +158,15 @@ sessionInfo()
 #> [1] dbplyr_2.6.0     dplyr_1.2.1      pixarfilms_0.2.1
 #> 
 #> loaded via a namespace (and not attached):
-#>  [1] bit_4.6.0         jsonlite_2.0.0    compiler_4.6.1    tidyselect_1.2.1 
-#>  [5] blob_1.3.0        jquerylib_0.1.4   systemfonts_1.3.2 textshaping_1.0.5
+#>  [1] bit_4.6.0         jsonlite_2.0.0    compiler_4.6.2    tidyselect_1.2.1 
+#>  [5] blob_1.3.0        jquerylib_0.1.4   systemfonts_1.3.6 textshaping_1.1.0
 #>  [9] yaml_2.3.12       fastmap_1.2.0     R6_2.6.1          generics_0.1.4   
-#> [13] knitr_1.51        htmlwidgets_1.6.4 tibble_3.3.1      desc_1.4.3       
-#> [17] DBI_1.3.0         bslib_0.12.0      pillar_1.11.1     rlang_1.3.0      
-#> [21] cachem_1.1.0      xfun_0.60         fs_2.1.0          sass_0.4.10      
-#> [25] bit64_4.8.2       otel_0.2.0        RSQLite_3.53.3    memoise_2.0.1    
+#> [13] knitr_1.52        htmlwidgets_1.6.4 tibble_3.3.1      desc_1.4.3       
+#> [17] DBI_1.4.0         bslib_0.12.0      pillar_1.11.1     rlang_1.3.0      
+#> [21] cachem_1.1.0      xfun_0.63         fs_2.1.0          sass_0.5.0       
+#> [25] bit64_4.8.6       otel_0.3.0        RSQLite_3.54.1    memoise_2.0.1    
 #> [29] cli_3.6.6         pkgdown_2.2.1     magrittr_2.0.5    digest_0.6.39    
-#> [33] lifecycle_1.0.5   vctrs_0.7.3       evaluate_1.0.5    glue_1.8.1       
-#> [37] ragg_1.5.2        rmarkdown_2.31    tools_4.6.1       pkgconfig_2.0.3  
+#> [33] lifecycle_1.0.5   vctrs_0.7.4       evaluate_1.0.5    glue_1.8.1       
+#> [37] ragg_1.6.0        rmarkdown_2.32    tools_4.6.2       pkgconfig_2.0.3  
 #> [41] htmltools_0.5.9
 ```

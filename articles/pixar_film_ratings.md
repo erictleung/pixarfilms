@@ -193,13 +193,13 @@ all groups are consistent in rating Pixar films (p \< 0.001).
 ``` r
 
 sessionInfo()
-#> R version 4.6.1 (2026-06-24)
+#> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.4 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -214,21 +214,21 @@ sessionInfo()
 #> [1] stats     graphics  grDevices utils     datasets  methods   base     
 #> 
 #> other attached packages:
-#> [1] irr_0.85         lpSolve_5.6.23   stringr_1.6.0    ggplot2_4.0.3   
+#> [1] irr_0.85         lpSolve_5.6.23   stringr_1.6.0    ggplot2_4.0.5   
 #> [5] forcats_1.0.1    tidyr_1.3.2      dplyr_1.2.1      pixarfilms_0.2.1
 #> 
 #> loaded via a namespace (and not attached):
-#>  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.1     Rcpp_1.1.2        
-#>  [5] tidyselect_1.2.1   ggbeeswarm_0.7.3   jquerylib_0.1.4    systemfonts_1.3.2 
-#>  [9] scales_1.4.0       textshaping_1.0.5  yaml_2.3.12        fastmap_1.2.0     
-#> [13] R6_2.6.1           labeling_0.4.3     generics_0.1.4     knitr_1.51        
+#>  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     Rcpp_1.1.2        
+#>  [5] tidyselect_1.2.1   ggbeeswarm_0.7.3   jquerylib_0.1.4    systemfonts_1.3.6 
+#>  [9] scales_1.4.0       textshaping_1.1.0  yaml_2.3.12        fastmap_1.2.0     
+#> [13] R6_2.6.1           labeling_0.4.3     generics_0.1.4     knitr_1.52        
 #> [17] htmlwidgets_1.6.4  ggrepel_0.9.8      tibble_3.3.1       desc_1.4.3        
 #> [21] RColorBrewer_1.1-3 bslib_0.12.0       pillar_1.11.1      rlang_1.3.0       
-#> [25] stringi_1.8.9      cachem_1.1.0       xfun_0.60          S7_0.2.2          
-#> [29] fs_2.1.0           sass_0.4.10        otel_0.2.0         cli_3.6.6         
+#> [25] stringi_1.8.9      cachem_1.1.0       xfun_0.63          S7_1.0.1          
+#> [29] fs_2.1.0           sass_0.5.0         otel_0.3.0         cli_3.6.6         
 #> [33] withr_3.0.3        pkgdown_2.2.1      magrittr_2.0.5     digest_0.6.39     
-#> [37] grid_4.6.1         beeswarm_0.4.0     lifecycle_1.0.5    vipor_0.4.7       
-#> [41] vctrs_0.7.3        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      
-#> [45] ragg_1.5.2         rmarkdown_2.31     purrr_1.2.2        tools_4.6.1       
+#> [37] grid_4.6.2         beeswarm_0.4.0     lifecycle_1.0.5    vipor_0.4.7       
+#> [41] vctrs_0.7.4        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      
+#> [45] ragg_1.6.0         rmarkdown_2.32     purrr_1.2.2        tools_4.6.2       
 #> [49] pkgconfig_2.0.3    htmltools_0.5.9
 ```

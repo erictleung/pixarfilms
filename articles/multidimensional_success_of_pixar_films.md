@@ -77,13 +77,13 @@ pixar_films %>%
 ``` r
 
 sessionInfo()
-#> R version 4.6.1 (2026-06-24)
+#> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.4 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -98,19 +98,19 @@ sessionInfo()
 #> [1] stats     graphics  grDevices utils     datasets  methods   base     
 #> 
 #> other attached packages:
-#> [1] patchwork_1.3.2  lubridate_1.9.5  ggplot2_4.0.3    dplyr_1.2.1     
+#> [1] patchwork_1.3.2  lubridate_1.9.5  ggplot2_4.0.5    dplyr_1.2.1     
 #> [5] pixarfilms_0.2.1
 #> 
 #> loaded via a namespace (and not attached):
-#>  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.1     tidyselect_1.2.1  
-#>  [5] jquerylib_0.1.4    systemfonts_1.3.2  scales_1.4.0       textshaping_1.0.5 
+#>  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     tidyselect_1.2.1  
+#>  [5] jquerylib_0.1.4    systemfonts_1.3.6  scales_1.4.0       textshaping_1.1.0 
 #>  [9] yaml_2.3.12        fastmap_1.2.0      R6_2.6.1           generics_0.1.4    
-#> [13] knitr_1.51         htmlwidgets_1.6.4  tibble_3.3.1       desc_1.4.3        
+#> [13] knitr_1.52         htmlwidgets_1.6.4  tibble_3.3.1       desc_1.4.3        
 #> [17] bslib_0.12.0       pillar_1.11.1      RColorBrewer_1.1-3 rlang_1.3.0       
-#> [21] utf8_1.2.6         cachem_1.1.0       xfun_0.60          fs_2.1.0          
-#> [25] sass_0.4.10        S7_0.2.2           otel_0.2.0         timechange_0.4.0  
+#> [21] utf8_1.2.6         cachem_1.1.0       xfun_0.63          fs_2.1.0          
+#> [25] sass_0.5.0         S7_1.0.1           otel_0.3.0         timechange_0.4.0  
 #> [29] cli_3.6.6          withr_3.0.3        pkgdown_2.2.1      magrittr_2.0.5    
-#> [33] digest_0.6.39      grid_4.6.1         lifecycle_1.0.5    vctrs_0.7.3       
-#> [37] evaluate_1.0.5     glue_1.8.1         farver_2.1.2       ragg_1.5.2        
-#> [41] rmarkdown_2.31     tools_4.6.1        pkgconfig_2.0.3    htmltools_0.5.9
+#> [33] digest_0.6.39      grid_4.6.2         lifecycle_1.0.5    vctrs_0.7.4       
+#> [37] evaluate_1.0.5     glue_1.8.1         farver_2.1.2       ragg_1.6.0        
+#> [41] rmarkdown_2.32     tools_4.6.2        pkgconfig_2.0.3    htmltools_0.5.9
 ```

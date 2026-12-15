@@ -97,8 +97,8 @@ themes_vox = pd.read_csv("https://raw.githubusercontent.com/erictleung/pixarfilm
 ```
 
 You can also immediately explore the data using
-[here](https://pixarfilms-datasette.vercel.app/) using SQL, thanks to
-[Datasette](https://datasette.io/).
+[here](https://lite.datasette.io/?url=https%3A%2F%2Fraw.githubusercontent.com%2Ferictleung%2Fpixarfilms%2Fmain%2Fdata-raw%2Fpixarfilms-datasette%2Fpixarfilms.db#/)
+using SQL, thanks to [Datasette](https://datasette.io/).
 
 ## Feedback
 
